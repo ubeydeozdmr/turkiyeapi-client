@@ -1,0 +1,54 @@
+{
+  "name": "@turkiyeapi/client",
+  "version": "0.1.0",
+  "description": "Lightweight TypeScript client for TurkiyeAPI v2.",
+  "keywords": [
+    "turkiye",
+    "turkey",
+    "api",
+    "typescript",
+    "sdk",
+    "client"
+  ],
+  "author": "Ubeyde Emir Özdemir <ubeydeozdmr@gmail.com> (https://ubeyde.me)",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rm -rf dist",
+    "prepack": "npm run build",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ubeydeozdmr/turkiyeapi-client"
+  },
+  "bugs": {
+    "url": "https://github.com/ubeydeozdmr/turkiyeapi-client/issues"
+  },
+  "homepage": "https://github.com/ubeydeozdmr/turkiyeapi-client#readme"
+}
